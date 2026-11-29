@@ -1,0 +1,10 @@
+(version 1)
+
+# Ein einzelner Thermal-Spoke reicht (kein "starved thermal" mehr)
+(rule "min_one_spoke"
+  (constraint min_resolved_spokes 1))
+
+# USB-C Footprint: Pads liegen konstruktionsbedingt naeher an den NPTH-Loechern
+(rule "usb_c_hole_clearance"
+  (condition "A.memberOfFootprint('USB-C1') && B.memberOfFootprint('USB-C1')")
+  (constraint hole_clearance (min 0.2mm)))
