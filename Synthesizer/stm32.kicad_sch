@@ -4210,6 +4210,10 @@
 		(uuid "8b339c89-98b1-44fc-aa90-66bf7288922f")
 	)
 	(no_connect
+		(at 49.53 46.99)
+		(uuid "8c35edd3-677c-4d7c-8888-b0c66f932d90")
+	)
+	(no_connect
 		(at 83.82 71.12)
 		(uuid "91800db4-64a7-4a74-a102-8da73089985b")
 	)
@@ -6280,30 +6284,6 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
-			)
-		)
-	)
-	(global_label "VCC_2V5"
-		(shape input)
-		(at 49.53 46.99 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "62963779-ad78-4eb6-adea-7252db00ddd9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.619 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
 			)
 		)
 	)

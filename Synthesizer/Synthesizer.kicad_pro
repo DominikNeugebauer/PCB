@@ -72,6 +72,10 @@
       "diff_pair_dimensions": [],
       "drc_exclusions": [
         [
+          "courtyards_overlap|283664583|46885990|2563e129-77c5-4681-9579-7209ee49ebc9|5f787ac3-0547-4fb1-bf35-8316914a788f",
+          ""
+        ],
+        [
           "npth_inside_courtyard|254700000|47240000|8e3e35bb-30ec-4ec9-a71c-ce313cb971a0|165646a1-4137-4f3f-ac07-166934811676",
           ""
         ],
@@ -88,11 +92,15 @@
           ""
         ],
         [
-          "pth_inside_courtyard|277830000|50020000|b85ee657-f672-43af-9a8a-e219a98d6023|5f787ac3-0547-4fb1-bf35-8316914a788f",
+          "pth_inside_courtyard|267200000|54740000|af643405-73e7-4b6d-93e9-e184bae4765c|165646a1-4137-4f3f-ac07-166934811676",
           ""
         ],
         [
-          "pth_inside_courtyard|277830000|56370000|3cdddeed-009c-4224-a6c3-74d4eebaed77|5f787ac3-0547-4fb1-bf35-8316914a788f",
+          "pth_inside_courtyard|277830000|50075000|def7e501-e9a9-4f70-a74a-5ca6770433f0|5f787ac3-0547-4fb1-bf35-8316914a788f",
+          ""
+        ],
+        [
+          "pth_inside_courtyard|277830000|56425000|ca0e2075-fb40-4d29-a8c2-9487076a8f84|5f787ac3-0547-4fb1-bf35-8316914a788f",
           ""
         ]
       ],
@@ -678,7 +686,7 @@
         "uuid": "8ebae1c8-317e-446a-8fa2-c7bda7f97182"
       }
     ],
-    "used_designators": "#PWR13,#PWR22-23,#PWR46,#PWR210-228,C40-41,C55,C137-147,D6,DISPLAY1,H1-4,J3-5,R4,R81-89,RV16,SW33,U7,U59-62",
+    "used_designators": "#PWR13,#PWR22-23,#PWR46,#PWR206-230,C40-41,C55,C135-155,D6,DISPLAY1,H1-4,J3-6,R4,R81-89,RV16,SW33,U7,U56,U59-62",
     "variants": []
   },
   "sheets": [
